@@ -7,31 +7,21 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0045000000000000005,
+      "wowPct": -0.0045,
       "forecastDeltaPct": 0.0
     },
     {
       "productId": "MAT-002",
-      "product": "MAIZE/CORN",
-      "action": "Review Supplier",
-      "priority": "high",
-      "color": "danger",
-      "riskSignal": "REVIEW",
-      "wowPct": 0.0022,
-      "forecastDeltaPct": 0.0003
-    },
-    {
-      "productId": "MAT-003",
       "product": "CORN FOB",
       "action": "Diversify Source",
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": -0.0034999999999999996,
-      "forecastDeltaPct": -0.018600000000000002
+      "wowPct": -0.0035,
+      "forecastDeltaPct": -0.0186
     },
     {
-      "productId": "MAT-004",
+      "productId": "MAT-003",
       "product": "CORN CIF",
       "action": "Review Supplier",
       "priority": "high",
@@ -41,7 +31,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-005",
+      "productId": "MAT-004",
       "product": "CORN BASIS",
       "action": "Review Supplier",
       "priority": "high",
@@ -51,7 +41,7 @@
       "forecastDeltaPct": 0.596
     },
     {
-      "productId": "MAT-006",
+      "productId": "MAT-005",
       "product": "CORN FAS",
       "action": "Hold",
       "priority": "low",
@@ -61,7 +51,7 @@
       "forecastDeltaPct": -0.0391
     },
     {
-      "productId": "MAT-007",
+      "productId": "MAT-006",
       "product": "CORN CPT",
       "action": "Review Supplier",
       "priority": "high",
@@ -71,7 +61,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-008",
+      "productId": "MAT-007",
       "product": "Corn DDG CIF",
       "action": "Review Supplier",
       "priority": "high",
@@ -81,7 +71,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-009",
+      "productId": "MAT-008",
       "product": "Corn DDG FOB",
       "action": "Monitor",
       "priority": "medium",
@@ -91,7 +81,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-010",
+      "productId": "MAT-009",
       "product": "SOYMEAL CIF",
       "action": "Monitor",
       "priority": "medium",
@@ -101,7 +91,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-011",
+      "productId": "MAT-010",
       "product": "SOYMEAL CIF Hi-Pro",
       "action": "Diversify Source",
       "priority": "high",
@@ -111,7 +101,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-012",
+      "productId": "MAT-011",
       "product": "SOYMEAL CIF SMP",
       "action": "Strong Buy",
       "priority": "high",
@@ -121,7 +111,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-013",
+      "productId": "MAT-012",
       "product": "SOYMEAL FOB Hi-Pro",
       "action": "Review Supplier",
       "priority": "high",
@@ -131,37 +121,37 @@
       "forecastDeltaPct": 0.0097
     },
     {
-      "productId": "MAT-014",
+      "productId": "MAT-013",
       "product": "SOYMEAL FOB",
       "action": "Strong Buy",
       "priority": "high",
       "color": "success",
       "riskSignal": "OPTIMAL",
       "wowPct": 0.0085,
-      "forecastDeltaPct": 0.014199999999999999
+      "forecastDeltaPct": 0.0142
     },
     {
-      "productId": "MAT-015",
+      "productId": "MAT-014",
       "product": "SOYMEAL FOB SMP",
       "action": "Hold",
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
       "wowPct": 0.0048,
-      "forecastDeltaPct": -0.011000000000000001
+      "forecastDeltaPct": -0.011
     },
     {
-      "productId": "MAT-016",
+      "productId": "MAT-015",
       "product": "SOYMEAL",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0174,
+      "wowPct": -0.0006,
       "forecastDeltaPct": 0.0002
     },
     {
-      "productId": "MAT-017",
+      "productId": "MAT-016",
       "product": "SOYMEAL CBOT",
       "action": "Review Supplier",
       "priority": "high",
@@ -171,17 +161,17 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-018",
+      "productId": "MAT-017",
       "product": "SOYMEAL BASIS",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
       "wowPct": 0.0,
-      "forecastDeltaPct": 0.08529999999999999
+      "forecastDeltaPct": 0.0853
     },
     {
-      "productId": "MAT-019",
+      "productId": "MAT-018",
       "product": "SOYBEAN ORGANIC FEED",
       "action": "Review Supplier",
       "priority": "high",
@@ -191,7 +181,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-020",
+      "productId": "MAT-019",
       "product": "SOYBEAN BASIS",
       "action": "Review Supplier",
       "priority": "high",
@@ -201,7 +191,7 @@
       "forecastDeltaPct": 0.5543
     },
     {
-      "productId": "MAT-021",
+      "productId": "MAT-020",
       "product": "Soybean CBOT",
       "action": "Review Supplier",
       "priority": "high",
@@ -211,7 +201,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-022",
+      "productId": "MAT-021",
       "product": "Soybean CFR",
       "action": "Strong Buy",
       "priority": "high",
@@ -221,7 +211,7 @@
       "forecastDeltaPct": 0.0635
     },
     {
-      "productId": "MAT-023",
+      "productId": "MAT-022",
       "product": "Soybean CIF",
       "action": "Review Supplier",
       "priority": "high",
@@ -231,27 +221,27 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-024",
+      "productId": "MAT-023",
       "product": "SOYBEAN FOB",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
       "wowPct": -0.042,
-      "forecastDeltaPct": 0.050199999999999995
+      "forecastDeltaPct": 0.0502
     },
     {
-      "productId": "MAT-025",
+      "productId": "MAT-024",
       "product": "Soybean FAS",
       "action": "Hold",
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
-      "wowPct": -0.042199999999999994,
+      "wowPct": -0.0422,
       "forecastDeltaPct": 0.0509
     },
     {
-      "productId": "MAT-026",
+      "productId": "MAT-025",
       "product": "Soybean Feed",
       "action": "Review Supplier",
       "priority": "high",
@@ -261,17 +251,17 @@
       "forecastDeltaPct": -0.0263
     },
     {
-      "productId": "MAT-027",
+      "productId": "MAT-026",
       "product": "SOYBEAN OIL CFR Crude",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.016200000000000003,
-      "forecastDeltaPct": 0.011000000000000001
+      "wowPct": -0.0162,
+      "forecastDeltaPct": 0.011
     },
     {
-      "productId": "MAT-028",
+      "productId": "MAT-027",
       "product": "SOYBEAN OIL FOB Crude",
       "action": "Buy",
       "priority": "medium",
@@ -281,17 +271,17 @@
       "forecastDeltaPct": 0.0072
     },
     {
-      "productId": "MAT-029",
+      "productId": "MAT-028",
       "product": "SOYBEAN OIL FOB Refined",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.051100000000000007,
+      "wowPct": -0.0511,
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-030",
+      "productId": "MAT-029",
       "product": "ANIMAL FEED",
       "action": "Diversify Source",
       "priority": "high",
@@ -301,7 +291,7 @@
       "forecastDeltaPct": 1.0733
     },
     {
-      "productId": "MAT-031",
+      "productId": "MAT-030",
       "product": "WHEAT BRAN",
       "action": "Review Supplier",
       "priority": "high",
@@ -311,17 +301,7 @@
       "forecastDeltaPct": -0.0789
     },
     {
-      "productId": "MAT-032",
-      "product": "WHEAT BRAN",
-      "action": "Review Supplier",
-      "priority": "high",
-      "color": "danger",
-      "riskSignal": "REVIEW",
-      "wowPct": -0.018600000000000002,
-      "forecastDeltaPct": 0.0004
-    },
-    {
-      "productId": "MAT-033",
+      "productId": "MAT-031",
       "product": "DDGS",
       "action": "Review Supplier",
       "priority": "high",
@@ -331,47 +311,37 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-034",
-      "product": "DDGS",
-      "action": "Review Supplier",
-      "priority": "high",
-      "color": "danger",
-      "riskSignal": "REVIEW",
-      "wowPct": -0.07769999999999999,
-      "forecastDeltaPct": 0.01
-    },
-    {
-      "productId": "MAT-035",
+      "productId": "MAT-032",
       "product": "L-METHIONINE",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
       "riskSignal": "OPTIMAL",
       "wowPct": -0.0987,
-      "forecastDeltaPct": -0.17489999999999997
+      "forecastDeltaPct": -0.1749
     },
     {
-      "productId": "MAT-036",
+      "productId": "MAT-033",
       "product": "MONO CALCIUM PHOSPHATE (MCP)",
       "action": "Diversify Source",
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": 0.0,
+      "wowPct": -0.0296,
       "forecastDeltaPct": -0.141
     },
     {
-      "productId": "MAT-037",
+      "productId": "MAT-034",
       "product": "DICALCIUM PHOSPHATE (DCP)",
       "action": "Diversify Source",
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": 0.0,
+      "wowPct": -0.0489,
       "forecastDeltaPct": -0.0005
     },
     {
-      "productId": "MAT-038",
+      "productId": "MAT-035",
       "product": "CORN GLUTEN FEED",
       "action": "Review Supplier",
       "priority": "high",
@@ -381,17 +351,7 @@
       "forecastDeltaPct": 0.1968
     },
     {
-      "productId": "MAT-039",
-      "product": "CORN GLUTEN FEED",
-      "action": "Review Supplier",
-      "priority": "high",
-      "color": "danger",
-      "riskSignal": "REVIEW",
-      "wowPct": 0.0,
-      "forecastDeltaPct": 0.0
-    },
-    {
-      "productId": "MAT-040",
+      "productId": "MAT-036",
       "product": "PH RAW MATERIALS",
       "action": "Hold",
       "priority": "low",
@@ -401,7 +361,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-041",
+      "productId": "MAT-037",
       "product": "RAPESEED Meal (RSM)",
       "action": "Review Supplier",
       "priority": "high",
@@ -411,7 +371,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-042",
+      "productId": "MAT-038",
       "product": "RAPESEED / CANOLA CPT",
       "action": "Review Supplier",
       "priority": "high",
@@ -421,37 +381,37 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-043",
+      "productId": "MAT-039",
       "product": "RAPESEED / CANOLA FOB",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.022099999999999998,
+      "wowPct": -0.0221,
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-044",
+      "productId": "MAT-040",
       "product": "RAPESEED OIL FOB Refined",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.011899999999999999,
+      "wowPct": -0.0119,
       "forecastDeltaPct": -0.0025
     },
     {
-      "productId": "MAT-045",
+      "productId": "MAT-041",
       "product": "RAPESEED EXTRACT",
       "action": "Hold",
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.009000000000000001,
+      "wowPct": -0.0005,
       "forecastDeltaPct": -0.2
     },
     {
-      "productId": "MAT-046",
+      "productId": "MAT-042",
       "product": "WHEAT CBOT",
       "action": "Review Supplier",
       "priority": "high",
@@ -461,7 +421,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-047",
+      "productId": "MAT-043",
       "product": "WHEAT 10%",
       "action": "Review Supplier",
       "priority": "high",
@@ -471,27 +431,27 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-048",
+      "productId": "MAT-044",
       "product": "WHEAT CBOT 10.5%",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
       "wowPct": 0.0105,
-      "forecastDeltaPct": -0.0034999999999999996
+      "forecastDeltaPct": -0.0035
     },
     {
-      "productId": "MAT-049",
+      "productId": "MAT-045",
       "product": "WHEAT CBOT 11.5%",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.020499999999999997,
+      "wowPct": -0.0205,
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-050",
+      "productId": "MAT-046",
       "product": "WHEAT CBOT 12.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -501,7 +461,7 @@
       "forecastDeltaPct": -0.0037
     },
     {
-      "productId": "MAT-051",
+      "productId": "MAT-047",
       "product": "WHEAT AND WHEAT BRAN CBOT 13.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -511,7 +471,7 @@
       "forecastDeltaPct": -0.0281
     },
     {
-      "productId": "MAT-052",
+      "productId": "MAT-048",
       "product": "WHEAT CBOT 14.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -521,17 +481,17 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-053",
+      "productId": "MAT-049",
       "product": "WHEAT FEED",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.009300000000000001,
+      "wowPct": -0.0093,
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-054",
+      "productId": "MAT-050",
       "product": "WHEAT FOB 10%",
       "action": "Review Supplier",
       "priority": "high",
@@ -541,17 +501,17 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-055",
+      "productId": "MAT-051",
       "product": "WHEAT FOB 10.5%",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
       "wowPct": 0.0105,
-      "forecastDeltaPct": -0.0034999999999999996
+      "forecastDeltaPct": -0.0035
     },
     {
-      "productId": "MAT-056",
+      "productId": "MAT-052",
       "product": "WHEAT FOB 11%",
       "action": "Review Supplier",
       "priority": "high",
@@ -561,17 +521,17 @@
       "forecastDeltaPct": -0.0139
     },
     {
-      "productId": "MAT-057",
+      "productId": "MAT-053",
       "product": "WHEAT FOB 11.5%",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.020499999999999997,
+      "wowPct": -0.0205,
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-058",
+      "productId": "MAT-054",
       "product": "WHEAT FOB 12.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -581,7 +541,7 @@
       "forecastDeltaPct": -0.0037
     },
     {
-      "productId": "MAT-059",
+      "productId": "MAT-055",
       "product": "WHEAT FOB 13.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -591,7 +551,7 @@
       "forecastDeltaPct": 0.0051
     },
     {
-      "productId": "MAT-060",
+      "productId": "MAT-056",
       "product": "WHEAT FOB 14.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -601,7 +561,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-061",
+      "productId": "MAT-057",
       "product": "WHEAT FOB 9.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -611,7 +571,7 @@
       "forecastDeltaPct": -0.0037
     },
     {
-      "productId": "MAT-062",
+      "productId": "MAT-058",
       "product": "WHEAT CIF 10.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -621,7 +581,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-063",
+      "productId": "MAT-059",
       "product": "WHEAT CIF 11.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -631,7 +591,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-064",
+      "productId": "MAT-060",
       "product": "WHEAT CIF 12.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -641,7 +601,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-065",
+      "productId": "MAT-061",
       "product": "WHEAT CIF 13.5%",
       "action": "Review Supplier",
       "priority": "high",
@@ -651,17 +611,17 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-066",
+      "productId": "MAT-062",
       "product": "WHEAT CIF 14.5%",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.021400000000000002,
+      "wowPct": 0.0214,
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-067",
+      "productId": "MAT-063",
       "product": "WHEAT CIF Feed",
       "action": "Review Supplier",
       "priority": "high",
@@ -671,7 +631,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-068",
+      "productId": "MAT-064",
       "product": "WHEAT FOB Midds",
       "action": "Review Supplier",
       "priority": "high",
@@ -681,17 +641,17 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-069",
+      "productId": "MAT-065",
       "product": "WHEAT",
       "action": "Review Supplier",
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0121,
-      "forecastDeltaPct": 0.006999999999999999
+      "wowPct": 0.2146,
+      "forecastDeltaPct": 0.007
     },
     {
-      "productId": "MAT-070",
+      "productId": "MAT-066",
       "product": "BERLEY",
       "action": "Monitor",
       "priority": "medium",
@@ -701,7 +661,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-071",
+      "productId": "MAT-067",
       "product": "COTTON SEED OIL",
       "action": "Review Supplier",
       "priority": "high",
@@ -711,7 +671,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-072",
+      "productId": "MAT-068",
       "product": "CORN GLUTEN MEAL",
       "action": "Review Supplier",
       "priority": "high",
@@ -721,7 +681,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-073",
+      "productId": "MAT-069",
       "product": "SUNFLOWER MEAL",
       "action": "Monitor",
       "priority": "medium",
@@ -731,7 +691,7 @@
       "forecastDeltaPct": 0.1654
     },
     {
-      "productId": "MAT-074",
+      "productId": "MAT-070",
       "product": "Fish Oil",
       "action": "Monitor",
       "priority": "medium",
@@ -741,7 +701,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-075",
+      "productId": "MAT-071",
       "product": "L-THREONINE",
       "action": "Hold",
       "priority": "low",
@@ -751,37 +711,17 @@
       "forecastDeltaPct": -0.12
     },
     {
-      "productId": "MAT-076",
+      "productId": "MAT-072",
       "product": "L-LYSINE",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
       "riskSignal": "OPTIMAL",
-      "wowPct": -0.013500000000000002,
+      "wowPct": -0.0135,
       "forecastDeltaPct": -0.1968
     },
     {
-      "productId": "MAT-077",
-      "product": "L-LYSINE",
-      "action": "Monitor",
-      "priority": "medium",
-      "color": "warning",
-      "riskSignal": "MONITOR",
-      "wowPct": -0.013500000000000002,
-      "forecastDeltaPct": 0.0045000000000000005
-    },
-    {
-      "productId": "MAT-078",
-      "product": "L-THREONINE",
-      "action": "Hold",
-      "priority": "low",
-      "color": "neutral",
-      "riskSignal": "OPTIMAL",
-      "wowPct": 0.0,
-      "forecastDeltaPct": -0.12
-    },
-    {
-      "productId": "MAT-079",
+      "productId": "MAT-073",
       "product": "CHOLINE CHLORIDE",
       "action": "Monitor",
       "priority": "medium",
@@ -791,7 +731,7 @@
       "forecastDeltaPct": 0.0004
     },
     {
-      "productId": "MAT-080",
+      "productId": "MAT-074",
       "product": "DL-METHIONINE",
       "action": "Monitor",
       "priority": "medium",
@@ -801,7 +741,7 @@
       "forecastDeltaPct": 0.0042
     },
     {
-      "productId": "MAT-081",
+      "productId": "MAT-075",
       "product": "FEED PREMIX",
       "action": "Monitor",
       "priority": "medium",
@@ -811,7 +751,7 @@
       "forecastDeltaPct": -0.0001
     },
     {
-      "productId": "MAT-082",
+      "productId": "MAT-076",
       "product": "FEED SUPPLEMENT (LIQUID)",
       "action": "Monitor",
       "priority": "medium",
@@ -821,7 +761,7 @@
       "forecastDeltaPct": -0.0837
     },
     {
-      "productId": "MAT-083",
+      "productId": "MAT-077",
       "product": "FEED SUPPLEMENT (POWDER)",
       "action": "Monitor",
       "priority": "medium",
@@ -831,17 +771,17 @@
       "forecastDeltaPct": -0.1862
     },
     {
-      "productId": "MAT-084",
+      "productId": "MAT-078",
       "product": "FEED SUPPLEMENT (OTHER)",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
       "wowPct": -0.0493,
-      "forecastDeltaPct": 0.08109999999999999
+      "forecastDeltaPct": 0.0811
     },
     {
-      "productId": "MAT-085",
+      "productId": "MAT-079",
       "product": "FISH MEAL",
       "action": "Monitor",
       "priority": "medium",
@@ -851,7 +791,7 @@
       "forecastDeltaPct": 0.0016
     },
     {
-      "productId": "MAT-086",
+      "productId": "MAT-080",
       "product": "OTHER PROTEIN / MEAL",
       "action": "Monitor",
       "priority": "medium",
@@ -861,7 +801,7 @@
       "forecastDeltaPct": 0.0004
     },
     {
-      "productId": "MAT-087",
+      "productId": "MAT-081",
       "product": "POULTRY MEAL",
       "action": "Monitor",
       "priority": "medium",
@@ -871,7 +811,7 @@
       "forecastDeltaPct": -0.0294
     },
     {
-      "productId": "MAT-088",
+      "productId": "MAT-082",
       "product": "SHRIMP MEAL",
       "action": "Monitor",
       "priority": "medium",
@@ -881,7 +821,7 @@
       "forecastDeltaPct": 0.0
     },
     {
-      "productId": "MAT-089",
+      "productId": "MAT-083",
       "product": "AMINO ACID (FEED)",
       "action": "Hold",
       "priority": "low",
@@ -891,27 +831,27 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-090",
+      "productId": "MAT-084",
       "product": "FEED ADDITIVE",
       "action": "Diversify Source",
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": 3.2036000000000002,
-      "forecastDeltaPct": -0.40369999999999995
+      "wowPct": 3.2036,
+      "forecastDeltaPct": -0.4037
     },
     {
-      "productId": "MAT-091",
+      "productId": "MAT-085",
       "product": "LIMESTONE POWDER",
       "action": "Hold",
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.008199999999999999,
-      "forecastDeltaPct": -0.22899999999999998
+      "wowPct": 0.0082,
+      "forecastDeltaPct": -0.229
     },
     {
-      "productId": "MAT-092",
+      "productId": "MAT-086",
       "product": "DISTILLER CORN OIL",
       "action": "Monitor",
       "priority": "medium",
@@ -921,7 +861,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-093",
+      "productId": "MAT-087",
       "product": "SUNSEED OIL",
       "action": "Monitor",
       "priority": "medium",
@@ -931,7 +871,7 @@
       "forecastDeltaPct": null
     },
     {
-      "productId": "MAT-094",
+      "productId": "MAT-088",
       "product": "CORN GLUTEN OIL",
       "action": "Monitor",
       "priority": "medium",
@@ -939,6 +879,296 @@
       "riskSignal": "MONITOR",
       "wowPct": -0.0788,
       "forecastDeltaPct": null
+    },
+    {
+      "productId": "MAT-089",
+      "product": "Oats",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.2362,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-090",
+      "product": "Broken Rice",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 1.1566,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-091",
+      "product": "Millet",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-092",
+      "product": "Maize Flour",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.042,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-093",
+      "product": "Corn Grits",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-094",
+      "product": "Soybean Flour",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 2.7926,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-095",
+      "product": "Tapioca Residue",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0001,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-096",
+      "product": "Beet Pulp",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": null,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-097",
+      "product": "Cottonseed Meal",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.1424,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-098",
+      "product": "Linseed Meal",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0005,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-099",
+      "product": "Copra Meal",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": null,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-100",
+      "product": "Palm Kernel Meal",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.006,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-101",
+      "product": "Mustard Oil Cake",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0001,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-102",
+      "product": "Rice Bran (Dorb)",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.1771,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-103",
+      "product": "Vegetable Feed Material",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0989,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-104",
+      "product": "Soya Protein (Chunks)",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0015,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-105",
+      "product": "Crude Soybean Oil",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0279,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-106",
+      "product": "Hydrogenated Vegetable Fat",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0007,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-107",
+      "product": "Epoxidized Soybean Oil",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0655,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-108",
+      "product": "Cane Molasses",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0269,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-109",
+      "product": "Other Molasses",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0158,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-110",
+      "product": "Salt",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0429,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-111",
+      "product": "Copper Sulphate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.1293,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-112",
+      "product": "Ferrous Sulphate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0214,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-113",
+      "product": "Zinc Sulphate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.0,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-114",
+      "product": "Cobalt Sulphate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": -0.0384,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-115",
+      "product": "Sodium Bicarbonate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.1308,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-116",
+      "product": "Soya Lecithin",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.1186,
+      "forecastDeltaPct": 0.0
+    },
+    {
+      "productId": "MAT-117",
+      "product": "Tricalcium Phosphate",
+      "action": "Review Supplier",
+      "priority": "high",
+      "color": "danger",
+      "riskSignal": "REVIEW",
+      "wowPct": 0.1496,
+      "forecastDeltaPct": 0.0
     }
   ]
 }

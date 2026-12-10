@@ -13,17 +13,6 @@
     },
     {
       "productId": "MAT-002",
-      "product": "MAIZE/CORN",
-      "akijSourcingCountry": "Brazil",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
-      "costGapPct": null,
-      "riskSignal": "REVIEW",
-      "procurementAction": "Review Supplier"
-    },
-    {
-      "productId": "MAT-003",
       "product": "CORN FOB",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 217.5,
@@ -34,7 +23,7 @@
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-004",
+      "productId": "MAT-003",
       "product": "CORN CIF",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -45,7 +34,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-005",
+      "productId": "MAT-004",
       "product": "CORN BASIS",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -56,7 +45,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-006",
+      "productId": "MAT-005",
       "product": "CORN FAS",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 217.5,
@@ -67,7 +56,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-007",
+      "productId": "MAT-006",
       "product": "CORN CPT",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -78,7 +67,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-008",
+      "productId": "MAT-007",
       "product": "Corn DDG CIF",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -89,7 +78,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-009",
+      "productId": "MAT-008",
       "product": "Corn DDG FOB",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -100,7 +89,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-010",
+      "productId": "MAT-009",
       "product": "SOYMEAL CIF",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 465.0,
@@ -111,7 +100,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-011",
+      "productId": "MAT-010",
       "product": "SOYMEAL CIF Hi-Pro",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 487.0,
@@ -122,7 +111,7 @@
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-012",
+      "productId": "MAT-011",
       "product": "SOYMEAL CIF SMP",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 363.75,
@@ -133,7 +122,7 @@
       "procurementAction": "Strong Buy"
     },
     {
-      "productId": "MAT-013",
+      "productId": "MAT-012",
       "product": "SOYMEAL FOB Hi-Pro",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -144,7 +133,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-014",
+      "productId": "MAT-013",
       "product": "SOYMEAL FOB",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 363.75,
@@ -155,7 +144,7 @@
       "procurementAction": "Strong Buy"
     },
     {
-      "productId": "MAT-015",
+      "productId": "MAT-014",
       "product": "SOYMEAL FOB SMP",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 363.75,
@@ -166,18 +155,18 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-016",
+      "productId": "MAT-015",
       "product": "SOYMEAL",
       "akijSourcingCountry": "Brazil",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
-      "costGapPct": null,
+      "akijQuotedPrice": 532.4,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 489.99,
+      "costGapPct": 0.0866,
       "riskSignal": "REVIEW",
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-017",
+      "productId": "MAT-016",
       "product": "SOYMEAL CBOT",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -188,7 +177,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-018",
+      "productId": "MAT-017",
       "product": "SOYMEAL BASIS",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -199,7 +188,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-019",
+      "productId": "MAT-018",
       "product": "SOYBEAN ORGANIC FEED",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -210,7 +199,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-020",
+      "productId": "MAT-019",
       "product": "SOYBEAN BASIS",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -221,7 +210,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-021",
+      "productId": "MAT-020",
       "product": "Soybean CBOT",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -232,7 +221,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-022",
+      "productId": "MAT-021",
       "product": "Soybean CFR",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 520.0,
@@ -243,7 +232,7 @@
       "procurementAction": "Strong Buy"
     },
     {
-      "productId": "MAT-023",
+      "productId": "MAT-022",
       "product": "Soybean CIF",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -254,7 +243,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-024",
+      "productId": "MAT-023",
       "product": "SOYBEAN FOB",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 471.25,
@@ -265,7 +254,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-025",
+      "productId": "MAT-024",
       "product": "Soybean FAS",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 471.25,
@@ -276,7 +265,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-026",
+      "productId": "MAT-025",
       "product": "Soybean Feed",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -287,7 +276,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-027",
+      "productId": "MAT-026",
       "product": "SOYBEAN OIL CFR Crude",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -298,7 +287,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-028",
+      "productId": "MAT-027",
       "product": "SOYBEAN OIL FOB Crude",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 1186.0,
@@ -309,7 +298,7 @@
       "procurementAction": "Buy"
     },
     {
-      "productId": "MAT-029",
+      "productId": "MAT-028",
       "product": "SOYBEAN OIL FOB Refined",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
@@ -320,7 +309,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-030",
+      "productId": "MAT-029",
       "product": "ANIMAL FEED",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": 520.0,
@@ -331,7 +320,7 @@
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-031",
+      "productId": "MAT-030",
       "product": "WHEAT BRAN",
       "akijSourcingCountry": "Nigeria",
       "akijQuotedPrice": null,
@@ -342,18 +331,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-032",
-      "product": "WHEAT BRAN",
-      "akijSourcingCountry": "Nigeria",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
-      "costGapPct": null,
-      "riskSignal": "REVIEW",
-      "procurementAction": "Review Supplier"
-    },
-    {
-      "productId": "MAT-033",
+      "productId": "MAT-031",
       "product": "DDGS",
       "akijSourcingCountry": "Nigeria",
       "akijQuotedPrice": null,
@@ -364,18 +342,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-034",
-      "product": "DDGS",
-      "akijSourcingCountry": "Nigeria",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
-      "costGapPct": null,
-      "riskSignal": "REVIEW",
-      "procurementAction": "Review Supplier"
-    },
-    {
-      "productId": "MAT-035",
+      "productId": "MAT-032",
       "product": "L-METHIONINE",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 2700.0,
@@ -386,29 +353,29 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-036",
+      "productId": "MAT-033",
       "product": "MONO CALCIUM PHOSPHATE (MCP)",
       "akijSourcingCountry": "China",
-      "akijQuotedPrice": 1143.12,
-      "bestBuyCountry": "Morocco",
-      "bestBuyPrice": 648.0,
-      "costGapPct": 0.7641,
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "Finland",
+      "bestBuyPrice": 649.95,
+      "costGapPct": null,
       "riskSignal": "HIGH_COST",
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-037",
+      "productId": "MAT-034",
       "product": "DICALCIUM PHOSPHATE (DCP)",
       "akijSourcingCountry": "China",
-      "akijQuotedPrice": 829.71,
-      "bestBuyCountry": "India",
-      "bestBuyPrice": 617.09,
-      "costGapPct": 0.3446,
+      "akijQuotedPrice": 602.47,
+      "bestBuyCountry": "Japan",
+      "bestBuyPrice": 523.27,
+      "costGapPct": 0.1514,
       "riskSignal": "HIGH_COST",
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-038",
+      "productId": "MAT-035",
       "product": "CORN GLUTEN FEED",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -419,18 +386,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-039",
-      "product": "CORN GLUTEN FEED",
-      "akijSourcingCountry": "India",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
-      "costGapPct": null,
-      "riskSignal": "REVIEW",
-      "procurementAction": "Review Supplier"
-    },
-    {
-      "productId": "MAT-040",
+      "productId": "MAT-036",
       "product": "PH RAW MATERIALS",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 1584.0,
@@ -441,7 +397,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-041",
+      "productId": "MAT-037",
       "product": "RAPESEED Meal (RSM)",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -452,7 +408,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-042",
+      "productId": "MAT-038",
       "product": "RAPESEED / CANOLA CPT",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -463,7 +419,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-043",
+      "productId": "MAT-039",
       "product": "RAPESEED / CANOLA FOB",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -474,7 +430,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-044",
+      "productId": "MAT-040",
       "product": "RAPESEED OIL FOB Refined",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -485,18 +441,18 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-045",
+      "productId": "MAT-041",
       "product": "RAPESEED EXTRACT",
       "akijSourcingCountry": "India",
-      "akijQuotedPrice": 282.64,
-      "bestBuyCountry": "India",
-      "bestBuyPrice": 282.64,
-      "costGapPct": 0.0,
+      "akijQuotedPrice": 439.57,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 210.0,
+      "costGapPct": 1.0932,
       "riskSignal": "OPTIMAL",
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-046",
+      "productId": "MAT-042",
       "product": "WHEAT CBOT",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -507,7 +463,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-047",
+      "productId": "MAT-043",
       "product": "WHEAT 10%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -518,7 +474,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-048",
+      "productId": "MAT-044",
       "product": "WHEAT CBOT 10.5%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -529,7 +485,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-049",
+      "productId": "MAT-045",
       "product": "WHEAT CBOT 11.5%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -540,7 +496,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-050",
+      "productId": "MAT-046",
       "product": "WHEAT CBOT 12.5%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -551,7 +507,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-051",
+      "productId": "MAT-047",
       "product": "WHEAT AND WHEAT BRAN CBOT 13.5%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -562,7 +518,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-052",
+      "productId": "MAT-048",
       "product": "WHEAT CBOT 14.5%",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -573,7 +529,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-053",
+      "productId": "MAT-049",
       "product": "WHEAT FEED",
       "akijSourcingCountry": "India",
       "akijQuotedPrice": null,
@@ -584,7 +540,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-054",
+      "productId": "MAT-050",
       "product": "WHEAT FOB 10%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -595,7 +551,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-055",
+      "productId": "MAT-051",
       "product": "WHEAT FOB 10.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -606,7 +562,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-056",
+      "productId": "MAT-052",
       "product": "WHEAT FOB 11%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -617,7 +573,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-057",
+      "productId": "MAT-053",
       "product": "WHEAT FOB 11.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": 220.0,
@@ -628,7 +584,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-058",
+      "productId": "MAT-054",
       "product": "WHEAT FOB 12.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -639,7 +595,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-059",
+      "productId": "MAT-055",
       "product": "WHEAT FOB 13.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -650,7 +606,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-060",
+      "productId": "MAT-056",
       "product": "WHEAT FOB 14.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -661,7 +617,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-061",
+      "productId": "MAT-057",
       "product": "WHEAT FOB 9.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -672,7 +628,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-062",
+      "productId": "MAT-058",
       "product": "WHEAT CIF 10.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -683,7 +639,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-063",
+      "productId": "MAT-059",
       "product": "WHEAT CIF 11.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -694,7 +650,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-064",
+      "productId": "MAT-060",
       "product": "WHEAT CIF 12.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -705,7 +661,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-065",
+      "productId": "MAT-061",
       "product": "WHEAT CIF 13.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -716,7 +672,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-066",
+      "productId": "MAT-062",
       "product": "WHEAT CIF 14.5%",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -727,7 +683,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-067",
+      "productId": "MAT-063",
       "product": "WHEAT CIF Feed",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -738,7 +694,7 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-068",
+      "productId": "MAT-064",
       "product": "WHEAT FOB Midds",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
@@ -749,18 +705,18 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-069",
+      "productId": "MAT-065",
       "product": "WHEAT",
       "akijSourcingCountry": "Ukraine",
       "akijQuotedPrice": null,
-      "bestBuyCountry": null,
-      "bestBuyPrice": null,
+      "bestBuyCountry": "Argentina",
+      "bestBuyPrice": 286.93,
       "costGapPct": null,
       "riskSignal": "REVIEW",
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-070",
+      "productId": "MAT-066",
       "product": "BERLEY",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -771,7 +727,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-071",
+      "productId": "MAT-067",
       "product": "COTTON SEED OIL",
       "akijSourcingCountry": "United States of America",
       "akijQuotedPrice": null,
@@ -782,18 +738,18 @@
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-072",
+      "productId": "MAT-068",
       "product": "CORN GLUTEN MEAL",
       "akijSourcingCountry": "Brazil",
       "akijQuotedPrice": null,
       "bestBuyCountry": "United States",
-      "bestBuyPrice": 518.0,
+      "bestBuyPrice": 518.09,
       "costGapPct": null,
       "riskSignal": "REVIEW",
       "procurementAction": "Review Supplier"
     },
     {
-      "productId": "MAT-073",
+      "productId": "MAT-069",
       "product": "SUNFLOWER MEAL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -804,7 +760,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-074",
+      "productId": "MAT-070",
       "product": "Fish Oil",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -815,7 +771,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-075",
+      "productId": "MAT-071",
       "product": "L-THREONINE",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 1194.0,
@@ -826,7 +782,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-076",
+      "productId": "MAT-072",
       "product": "L-LYSINE",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 1200.0,
@@ -837,29 +793,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-077",
-      "product": "L-LYSINE",
-      "akijSourcingCountry": "-",
-      "akijQuotedPrice": null,
-      "bestBuyCountry": "China",
-      "bestBuyPrice": 1209.4,
-      "costGapPct": null,
-      "riskSignal": "MONITOR",
-      "procurementAction": "Monitor"
-    },
-    {
-      "productId": "MAT-078",
-      "product": "L-THREONINE",
-      "akijSourcingCountry": "China",
-      "akijQuotedPrice": 1194.0,
-      "bestBuyCountry": "China",
-      "bestBuyPrice": 1194.0,
-      "costGapPct": 0.0,
-      "riskSignal": "OPTIMAL",
-      "procurementAction": "Hold"
-    },
-    {
-      "productId": "MAT-079",
+      "productId": "MAT-073",
       "product": "CHOLINE CHLORIDE",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -870,7 +804,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-080",
+      "productId": "MAT-074",
       "product": "DL-METHIONINE",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -881,7 +815,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-081",
+      "productId": "MAT-075",
       "product": "FEED PREMIX",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -892,7 +826,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-082",
+      "productId": "MAT-076",
       "product": "FEED SUPPLEMENT (LIQUID)",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -903,7 +837,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-083",
+      "productId": "MAT-077",
       "product": "FEED SUPPLEMENT (POWDER)",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -914,7 +848,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-084",
+      "productId": "MAT-078",
       "product": "FEED SUPPLEMENT (OTHER)",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -925,7 +859,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-085",
+      "productId": "MAT-079",
       "product": "FISH MEAL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -936,7 +870,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-086",
+      "productId": "MAT-080",
       "product": "OTHER PROTEIN / MEAL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -947,7 +881,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-087",
+      "productId": "MAT-081",
       "product": "POULTRY MEAL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -958,7 +892,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-088",
+      "productId": "MAT-082",
       "product": "SHRIMP MEAL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -969,7 +903,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-089",
+      "productId": "MAT-083",
       "product": "AMINO ACID (FEED)",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 1214.0,
@@ -980,7 +914,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-090",
+      "productId": "MAT-084",
       "product": "FEED ADDITIVE",
       "akijSourcingCountry": "China",
       "akijQuotedPrice": 4094.87,
@@ -991,7 +925,7 @@
       "procurementAction": "Diversify Source"
     },
     {
-      "productId": "MAT-091",
+      "productId": "MAT-085",
       "product": "LIMESTONE POWDER",
       "akijSourcingCountry": "Egypt",
       "akijQuotedPrice": 62.67,
@@ -1002,7 +936,7 @@
       "procurementAction": "Hold"
     },
     {
-      "productId": "MAT-092",
+      "productId": "MAT-086",
       "product": "DISTILLER CORN OIL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -1013,7 +947,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-093",
+      "productId": "MAT-087",
       "product": "SUNSEED OIL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -1024,7 +958,7 @@
       "procurementAction": "Monitor"
     },
     {
-      "productId": "MAT-094",
+      "productId": "MAT-088",
       "product": "CORN GLUTEN OIL",
       "akijSourcingCountry": "-",
       "akijQuotedPrice": null,
@@ -1033,6 +967,325 @@
       "costGapPct": null,
       "riskSignal": "MONITOR",
       "procurementAction": "Monitor"
+    },
+    {
+      "productId": "MAT-089",
+      "product": "Oats",
+      "akijSourcingCountry": "Australia",
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "Ukraine",
+      "bestBuyPrice": 706.0,
+      "costGapPct": null,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-090",
+      "product": "Broken Rice",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 348.82,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 289.63,
+      "costGapPct": 0.2044,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-091",
+      "product": "Millet",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 351.0,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 351.0,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-092",
+      "product": "Maize Flour",
+      "akijSourcingCountry": "Malta",
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "USA",
+      "bestBuyPrice": 400.0,
+      "costGapPct": null,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-093",
+      "product": "Corn Grits",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 650.7,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 650.7,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-094",
+      "product": "Soybean Flour",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 827.51,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 827.51,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-095",
+      "product": "Tapioca Residue",
+      "akijSourcingCountry": "Vietnam",
+      "akijQuotedPrice": 372.12,
+      "bestBuyCountry": "Thailand",
+      "bestBuyPrice": 343.75,
+      "costGapPct": 0.0825,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-096",
+      "product": "Beet Pulp",
+      "akijSourcingCountry": "Egypt",
+      "akijQuotedPrice": 350.0,
+      "bestBuyCountry": "Egypt",
+      "bestBuyPrice": 350.0,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-097",
+      "product": "Cottonseed Meal",
+      "akijSourcingCountry": "Benin",
+      "akijQuotedPrice": 305.69,
+      "bestBuyCountry": "Benin",
+      "bestBuyPrice": 305.69,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-098",
+      "product": "Linseed Meal",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 600.36,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 600.36,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-099",
+      "product": "Copra Meal",
+      "akijSourcingCountry": "Indonesia",
+      "akijQuotedPrice": 258.84,
+      "bestBuyCountry": "Indonesia",
+      "bestBuyPrice": 258.84,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-100",
+      "product": "Palm Kernel Meal",
+      "akijSourcingCountry": "Malaysia",
+      "akijQuotedPrice": 309.31,
+      "bestBuyCountry": "Indonesia",
+      "bestBuyPrice": 259.16,
+      "costGapPct": 0.1935,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-101",
+      "product": "Mustard Oil Cake",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 344.09,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 288.57,
+      "costGapPct": 0.1924,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-102",
+      "product": "Rice Bran (Dorb)",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 242.55,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 178.64,
+      "costGapPct": 0.3578,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-103",
+      "product": "Vegetable Feed Material",
+      "akijSourcingCountry": "Bangladesh",
+      "akijQuotedPrice": 428.33,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 347.76,
+      "costGapPct": 0.2317,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-104",
+      "product": "Soya Protein (Chunks)",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 1791.13,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 1791.13,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-105",
+      "product": "Crude Soybean Oil",
+      "akijSourcingCountry": "Argentina",
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "Iraq",
+      "bestBuyPrice": 1062.32,
+      "costGapPct": null,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-106",
+      "product": "Hydrogenated Vegetable Fat",
+      "akijSourcingCountry": "Malaysia",
+      "akijQuotedPrice": 1580.29,
+      "bestBuyCountry": "Pakistan",
+      "bestBuyPrice": 1464.11,
+      "costGapPct": 0.0794,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-107",
+      "product": "Epoxidized Soybean Oil",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": 1355.86,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 1355.86,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-108",
+      "product": "Cane Molasses",
+      "akijSourcingCountry": "India",
+      "akijQuotedPrice": 182.9,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 161.87,
+      "costGapPct": 0.1299,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-109",
+      "product": "Other Molasses",
+      "akijSourcingCountry": "Bangladesh",
+      "akijQuotedPrice": 2642.41,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 2642.41,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-110",
+      "product": "Salt",
+      "akijSourcingCountry": "Taiwan",
+      "akijQuotedPrice": 128.75,
+      "bestBuyCountry": "Taiwan",
+      "bestBuyPrice": 128.75,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-111",
+      "product": "Copper Sulphate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "Vietnam",
+      "bestBuyPrice": 1466.67,
+      "costGapPct": null,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-112",
+      "product": "Ferrous Sulphate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": 230.5,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 230.5,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-113",
+      "product": "Zinc Sulphate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": 1218.45,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 1218.45,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-114",
+      "product": "Cobalt Sulphate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": 12358.15,
+      "bestBuyCountry": "India",
+      "bestBuyPrice": 10371.37,
+      "costGapPct": 0.1916,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-115",
+      "product": "Sodium Bicarbonate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": null,
+      "bestBuyCountry": "Oman",
+      "bestBuyPrice": 279.99,
+      "costGapPct": null,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-116",
+      "product": "Soya Lecithin",
+      "akijSourcingCountry": "Bangladesh",
+      "akijQuotedPrice": 797.74,
+      "bestBuyCountry": "Bangladesh",
+      "bestBuyPrice": 797.74,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
+    },
+    {
+      "productId": "MAT-117",
+      "product": "Tricalcium Phosphate",
+      "akijSourcingCountry": "China",
+      "akijQuotedPrice": 867.16,
+      "bestBuyCountry": "China",
+      "bestBuyPrice": 867.16,
+      "costGapPct": 0.0,
+      "riskSignal": "REVIEW",
+      "procurementAction": "Review Supplier"
     }
   ]
 }
