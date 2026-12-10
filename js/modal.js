@@ -2,7 +2,7 @@
 // modal.js — row detail modal shown when a table row is clicked
 // ==========================================================================
 import { AppState } from "./state.js";
-import { fmtUSD, fmtPct, riskLabel } from "./utils.js";
+import { fmtUSD, fmtPct, riskLabel, sourceBadge } from "./utils.js";
 
 export function openRowModal(productId) {
   const p = AppState.raw.products.products.find((x) => x.id === productId);
@@ -16,6 +16,7 @@ export function openRowModal(productId) {
       <div>
         <h3>${p.product}</h3>
         <span style="font-size:12px;color:var(--ink-500);">HS Code: ${p.hsCode} · Unit: ${p.unit}</span>
+        <div style="margin-top:6px;"><span class="cell-badge ${sourceBadge(p.source).cls}">${sourceBadge(p.source).label}</span></div>
       </div>
       <button class="modal-close" id="modalCloseBtn">
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>

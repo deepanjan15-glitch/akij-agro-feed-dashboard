@@ -2,7 +2,7 @@
 // signals.js — market signal cards, dependency cards, secondary tables
 // ==========================================================================
 import { AppState } from "./state.js";
-import { fmtUSD, fmtPct, riskLabel } from "./utils.js";
+import { fmtUSD, fmtPct, riskLabel, sourceBadge } from "./utils.js";
 
 const SIGNAL_ICONS = {
   go: `<path d="M20 6L9 17l-5-5"/>`,
@@ -85,7 +85,7 @@ export function renderSupplierTable(tableId) {
           <td class="cell-change ${s.costGapPct > 0 ? "pos" : "neg"}">${fmtPct(s.costGapPct)}</td>
           <td><span class="cell-badge ${riskLabel(s.riskSignal).tone}">${riskLabel(s.riskSignal).label}</span></td>
           <td>${s.procurementAction}</td>
-          <td>${productsById[s.productId]?.source || "-"}</td>
+          <td>${(() => { const b = sourceBadge(productsById[s.productId]?.source); return `<span class="cell-badge ${b.cls}">${b.label}</span>`; })()}</td>
         </tr>`).join("")}
     </tbody>`;
 }
@@ -93,21 +93,26 @@ export function renderSupplierTable(tableId) {
 export function renderRecommendationsTable(tableId) {
   const table = document.getElementById(tableId);
   const { recommendations } = AppState.raw.recommendations;
+  const productsById = Object.fromEntries(AppState.raw.products.products.map((p) => [p.id, p]));
   const ids = new Set(AppState.filtered.map((p) => p.id));
   const priorityRank = { high: 0, medium: 1, low: 2 };
   const list = recommendations.filter((r) => ids.has(r.productId)).sort((a, b) => priorityRank[a.priority] - priorityRank[b.priority]);
 
   table.innerHTML = `
-    <thead><tr><th>Material</th><th>Recommended Action</th><th>Priority</th><th>Risk Signal</th><th>WoW %</th><th>Forecast Δ %</th></tr></thead>
+    <thead><tr><th>Material</th><th>Source</th><th>Recommended Action</th><th>Priority</th><th>Risk Signal</th><th>WoW %</th><th>Forecast Δ %</th></tr></thead>
     <tbody>
-      ${list.map((r) => `
+      ${list.map((r) => {
+        const src = sourceBadge(productsById[r.productId]?.source);
+        return `
         <tr>
           <td class="cell-strong">${r.product}</td>
+          <td><span class="cell-badge ${src.cls}">${src.label}</span></td>
           <td>${r.action}</td>
           <td><span class="cell-badge ${r.color === "danger" ? "danger" : r.color === "success" ? "success" : r.color === "warning" ? "warning" : "neutral"}">${r.priority.toUpperCase()}</span></td>
           <td><span class="cell-badge ${riskLabel(r.riskSignal).tone}">${riskLabel(r.riskSignal).label}</span></td>
           <td class="cell-change ${r.wowPct > 0 ? "pos" : "neg"}">${fmtPct(r.wowPct)}</td>
           <td class="cell-change ${r.forecastDeltaPct > 0 ? "pos" : "neg"}">${fmtPct(r.forecastDeltaPct)}</td>
-        </tr>`).join("")}
+        </tr>`;
+      }).join("")}
     </tbody>`;
 }

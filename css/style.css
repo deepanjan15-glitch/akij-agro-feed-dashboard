@@ -546,6 +546,8 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: 12.5px; mi
 .cell-badge.warning { background: var(--warning-tint); color: var(--warning); }
 .cell-badge.danger { background: var(--danger-tint); color: var(--danger); }
 .cell-badge.neutral { background: var(--ink-100); color: var(--ink-500); }
+.cell-badge.fm { background: rgba(37, 99, 235, 0.13); color: #2563EB; }
+.cell-badge.nbr { background: rgba(139, 92, 246, 0.15); color: #8B5CF6; }
 .cell-change { font-weight: 700; font-variant-numeric: tabular-nums; }
 .cell-change.pos { color: var(--danger); }
 .cell-change.neg { color: var(--success); }

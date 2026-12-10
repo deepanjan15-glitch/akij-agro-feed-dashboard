@@ -2,10 +2,11 @@
 // table.js — main detailed analysis table (sort / search / paginate / modal)
 // ==========================================================================
 import { AppState } from "./state.js";
-import { fmtUSD, fmtPct, riskLabel } from "./utils.js";
+import { fmtUSD, fmtPct, riskLabel, sourceBadge } from "./utils.js";
 
 const COLUMNS = [
   { key: "product", label: "Material", sortable: true },
+  { key: "source", label: "Source", sortable: true, source: true },
   { key: "hsCode", label: "HS Code", sortable: true },
   { key: "lastWeekPrice", label: "Last Wk Price", sortable: true, fmt: (v) => fmtUSD(v) },
   { key: "currentAvgPrice", label: "Current Avg", sortable: true, fmt: (v) => fmtUSD(v), strong: true },
@@ -17,7 +18,6 @@ const COLUMNS = [
   { key: "bestBuyCountry", label: "Best Buy Origin", sortable: true },
   { key: "riskSignal", label: "Risk Signal", sortable: true, badge: true },
   { key: "procurementAction", label: "Recommendation", sortable: true },
-  { key: "source", label: "Source", sortable: true, fmt: (v) => v || "-" },
 ];
 
 export function renderTableToolbar(container) {
@@ -125,6 +125,10 @@ function rowHtml(p) {
       if (c.badge) {
         const r = riskLabel(p.riskSignal);
         return `<td><span class="cell-badge ${r.tone}">${r.label}</span></td>`;
+      }
+      if (c.source) {
+        const s = sourceBadge(p.source);
+        return `<td><span class="cell-badge ${s.cls}">${s.label}</span></td>`;
       }
       if (c.change) {
         const v = p[c.key];

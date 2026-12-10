@@ -83,6 +83,13 @@ export function riskLabel(signal) {
   }
 }
 
+export function sourceBadge(source) {
+  const s = (source || "").toLowerCase();
+  if (s.includes("fastmarket")) return { label: source, cls: "fm" };
+  if (s.includes("nbr")) return { label: source, cls: "nbr" };
+  return { label: source || "—", cls: "neutral" };
+}
+
 export function downloadCSV(filename, rows) {
   const csv = rows.map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(",")).join("\n");
   const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
