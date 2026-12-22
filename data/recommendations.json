@@ -7,7 +7,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0045,
+      "wowPct": 0.0141,
       "forecastDeltaPct": 0.0
     },
     {
@@ -17,7 +17,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": -0.0035,
+      "wowPct": 0.0141,
       "forecastDeltaPct": -0.0186
     },
     {
@@ -27,7 +27,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0279,
+      "wowPct": -0.0048,
       "forecastDeltaPct": 0.0
     },
     {
@@ -47,7 +47,7 @@
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.0152,
+      "wowPct": 0.0083,
       "forecastDeltaPct": -0.0391
     },
     {
@@ -67,7 +67,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0159,
+      "wowPct": 0.0115,
       "forecastDeltaPct": 0.0
     },
     {
@@ -77,7 +77,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": 0.015,
+      "wowPct": 0.011,
       "forecastDeltaPct": 0.0
     },
     {
@@ -87,7 +87,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": 0.0318,
+      "wowPct": 0.0237,
       "forecastDeltaPct": 0.0
     },
     {
@@ -97,7 +97,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": 0.0318,
+      "wowPct": 0.0058,
       "forecastDeltaPct": 0.0
     },
     {
@@ -107,7 +107,7 @@
       "priority": "high",
       "color": "success",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.0333,
+      "wowPct": 0.0041,
       "forecastDeltaPct": 0.0
     },
     {
@@ -117,7 +117,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0292,
+      "wowPct": 0.0225,
       "forecastDeltaPct": 0.0097
     },
     {
@@ -127,7 +127,7 @@
       "priority": "high",
       "color": "success",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.0085,
+      "wowPct": 0.0253,
       "forecastDeltaPct": 0.0142
     },
     {
@@ -137,7 +137,7 @@
       "priority": "low",
       "color": "neutral",
       "riskSignal": "OPTIMAL",
-      "wowPct": 0.0048,
+      "wowPct": 0.0269,
       "forecastDeltaPct": -0.011
     },
     {
@@ -377,7 +377,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0044,
+      "wowPct": 0.0,
       "forecastDeltaPct": null
     },
     {
@@ -387,7 +387,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0221,
+      "wowPct": 0.0191,
       "forecastDeltaPct": null
     },
     {
@@ -427,7 +427,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.004,
+      "wowPct": -0.0161,
       "forecastDeltaPct": 0.0
     },
     {
@@ -437,7 +437,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0105,
+      "wowPct": 0.0,
       "forecastDeltaPct": -0.0035
     },
     {
@@ -447,7 +447,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0205,
+      "wowPct": -0.013,
       "forecastDeltaPct": 0.0
     },
     {
@@ -457,7 +457,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.017,
+      "wowPct": 0.0103,
       "forecastDeltaPct": -0.0037
     },
     {
@@ -467,7 +467,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.212,
+      "wowPct": 0.0072,
       "forecastDeltaPct": -0.0281
     },
     {
@@ -497,7 +497,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.004,
+      "wowPct": -0.0161,
       "forecastDeltaPct": 0.0
     },
     {
@@ -507,7 +507,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0105,
+      "wowPct": 0.0,
       "forecastDeltaPct": -0.0035
     },
     {
@@ -517,7 +517,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0079,
+      "wowPct": -0.0105,
       "forecastDeltaPct": -0.0139
     },
     {
@@ -527,7 +527,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.0205,
+      "wowPct": -0.013,
       "forecastDeltaPct": 0.0
     },
     {
@@ -537,7 +537,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.017,
+      "wowPct": 0.0103,
       "forecastDeltaPct": -0.0037
     },
     {
@@ -547,7 +547,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0095,
+      "wowPct": 0.0072,
       "forecastDeltaPct": 0.0051
     },
     {
@@ -567,7 +567,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0074,
+      "wowPct": 0.0,
       "forecastDeltaPct": -0.0037
     },
     {
@@ -587,7 +587,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0229,
+      "wowPct": 0.0,
       "forecastDeltaPct": null
     },
     {
@@ -597,7 +597,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 0.0227,
+      "wowPct": 0.0,
       "forecastDeltaPct": null
     },
     {
@@ -627,7 +627,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": -0.0018,
+      "wowPct": 0.0183,
       "forecastDeltaPct": null
     },
     {
@@ -657,7 +657,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.0104,
+      "wowPct": 0.0214,
       "forecastDeltaPct": null
     },
     {
@@ -687,7 +687,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.0732,
+      "wowPct": -0.0167,
       "forecastDeltaPct": 0.1654
     },
     {
@@ -857,7 +857,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.0345,
+      "wowPct": 0.0,
       "forecastDeltaPct": null
     },
     {
@@ -867,7 +867,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": 0.0,
+      "wowPct": 0.0079,
       "forecastDeltaPct": null
     },
     {
@@ -877,7 +877,7 @@
       "priority": "medium",
       "color": "warning",
       "riskSignal": "MONITOR",
-      "wowPct": -0.0788,
+      "wowPct": 0.0,
       "forecastDeltaPct": null
     },
     {
