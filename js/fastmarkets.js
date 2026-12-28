@@ -4,9 +4,17 @@
 import { AppState } from "./state.js";
 import { fmtPct } from "./utils.js";
 
-function fmtPrice(v) {
+const CURRENCY_SYMBOL = {
+  USD: "$", EUR: "€", GBP: "£", UAH: "₴", BRL: "R$", PLN: "zł",
+  "US Dollar": "$", "US Dollar cent": "¢", "Euro": "€", "Brazilian real": "R$",
+  "Ukraine Hryvna": "₴", "Hryvnia": "₴", "Pound Sterling": "£",
+};
+
+function fmtPrice(v, currency) {
   if (v === null || v === undefined || Number.isNaN(v)) return "—";
-  return "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  const sym = CURRENCY_SYMBOL[currency] || CURRENCY_SYMBOL[currency?.trim?.()] || "$";
+  const n = Number(v).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  return v < 0 ? `-${sym}${Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 })}` : `${sym}${n}`;
 }
 
 function toneClass(changePct) {
@@ -21,23 +29,28 @@ export function renderFastmarketsKpis(containerId) {
   if (!el) return;
   const data = AppState.raw.fastmarkets;
   const items = data.items;
-  const mids = items.filter((i) => i.mid != null);
   const changes = items.filter((i) => i.changePct != null);
   const avgChange = changes.length
     ? changes.reduce((a, b) => a + b.changePct, 0) / changes.length
     : null;
   const up = changes.filter((i) => i.changePct > 0).length;
   const down = changes.filter((i) => i.changePct < 0).length;
-  const cheapest = mids.length ? mids.reduce((a, b) => (a.mid < b.mid ? a : b)) : null;
-  const mostExpensive = mids.length ? mids.reduce((a, b) => (a.mid > b.mid ? a : b)) : null;
+  // Comparable price extremes: positive, USD-denominated, non-basis assessments.
+  const priced = items.filter((i) =>
+    i.mid != null && i.mid > 0 &&
+    !/basis|premium/i.test(i.description || "") &&
+    /US Dollar|USD/i.test(i.currency || "")
+  );
+  const cheapest = priced.length ? priced.reduce((a, b) => (a.mid < b.mid ? a : b)) : null;
+  const mostExpensive = priced.length ? priced.reduce((a, b) => (a.mid > b.mid ? a : b)) : null;
 
   el.innerHTML = `
     <div class="kpi-card"><div class="kpi-value">${items.length}</div><div class="kpi-label">Live price assessments</div></div>
     <div class="kpi-card"><div class="kpi-value">${up}</div><div class="kpi-label">Rising (WoW)</div></div>
     <div class="kpi-card"><div class="kpi-value">${down}</div><div class="kpi-label">Falling (WoW)</div></div>
     <div class="kpi-card"><div class="kpi-value">${avgChange != null ? fmtPct(avgChange) : "—"}</div><div class="kpi-label">Avg weekly change</div></div>
-    <div class="kpi-card"><div class="kpi-value">${cheapest ? fmtPrice(cheapest.mid) : "—"}</div><div class="kpi-label">Cheapest — ${cheapest ? cheapest.description : ""}</div></div>
-    <div class="kpi-card"><div class="kpi-value">${mostExpensive ? fmtPrice(mostExpensive.mid) : "—"}</div><div class="kpi-label">Priciest — ${mostExpensive ? mostExpensive.description : ""}</div></div>`;
+    <div class="kpi-card"><div class="kpi-value">${cheapest ? fmtPrice(cheapest.mid, cheapest.currency) : "—"}</div><div class="kpi-label">Cheapest — ${cheapest ? cheapest.description : ""}</div></div>
+    <div class="kpi-card"><div class="kpi-value">${mostExpensive ? fmtPrice(mostExpensive.mid, mostExpensive.currency) : "—"}</div><div class="kpi-label">Priciest — ${mostExpensive ? mostExpensive.description : ""}</div></div>`;
 }
 
 export function renderFastmarketsTable(tableId, query = "") {
@@ -68,9 +81,9 @@ export function renderFastmarketsTable(tableId, query = "") {
         <td>${i.description || "—"}</td>
         <td>${i.location || "—"}</td>
         <td>${i.incoterm || "—"}</td>
-        <td class="hist-num">${fmtPrice(i.mid)}</td>
-        <td class="hist-num">${fmtPrice(i.low)}</td>
-        <td class="hist-num">${fmtPrice(i.high)}</td>
+        <td class="hist-num">${fmtPrice(i.mid, i.currency)}</td>
+        <td class="hist-num">${fmtPrice(i.low, i.currency)}</td>
+        <td class="hist-num">${fmtPrice(i.high, i.currency)}</td>
         <td class="hist-num">${chg}</td>
         <td>${i.date || "—"}</td>
         <td style="color:var(--ink-500);font-size:11px;">${i.symbol || "—"}</td>

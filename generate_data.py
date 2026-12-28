@@ -122,20 +122,64 @@ def hs_code(value):
     return s.replace(", ", " / ")
 
 
-def country_field(value):
-    """Cheapest-origin / best-buy columns: empty or '-' -> None."""
+# --------------------------------------------------------------------------
+# Country / origin normalization — collapse vendor label variants into a
+# canonical country and drop non-country values (commodities, regions) that
+# were mistakenly entered in the origin columns.
+# --------------------------------------------------------------------------
+COUNTRY_ALIASES = {
+    "United States of America": "United States",
+    "United States (USA)": "United States",
+    "United States-Pacific Northwest (Washington)": "United States",
+    "USA": "United States",
+    "U.S.A.": "United States",
+    "US": "United States",
+    "Federal Republic of Germany": "Germany",
+    "Russian Federation": "Russia",
+    "Spain (excluding XB, XC)": "Spain",
+    "Korea, Republic of": "South Korea",
+    "Republic of Korea": "South Korea",
+}
+
+NON_COUNTRY = {
+    "Wheat", "Corn", "Canola", "Rapeseed", "Sunseed", "Soybean", "Soybeans",
+    "NW Europe", "Black Sea", "Azov", "US Gulf", "US PNW",
+    "Baltic", "Mediterranean", "CIF", "FOB", "Premium", "Basis",
+}
+
+PRODUCT_ALIASES = {
+    "BERLEY": "Barley",
+    "Barely": "Barley",
+}
+
+
+def normalize_country(value):
+    """Return a clean country name, or None for non-country / empty values."""
     s = txt(value)
     if s in (None, "-"):
+        return None
+    s = COUNTRY_ALIASES.get(s, s)
+    if s in NON_COUNTRY:
         return None
     return s
 
 
+def normalize_product(value):
+    s = txt(value)
+    if s is None:
+        return None
+    return PRODUCT_ALIASES.get(s, s)
+
+
+def country_field(value):
+    """Cheapest-origin / best-buy columns: empty or '-' -> None."""
+    return normalize_country(value)
+
+
 def akij_field(value):
     """Akij sourcing column: empty or '-' -> '-'. """
-    s = txt(value)
-    if s in (None, "-"):
-        return "-"
-    return s
+    s = normalize_country(value)
+    return s if s else "-"
 
 
 def load_sheet(path):
@@ -149,7 +193,7 @@ def read_products(ws):
         g = lambda col: ws.cell(row=r, column=C[col]).value
         p = {
             "hsCode": hs_code(g("hs_code")),
-            "product": txt(g("product")),
+            "product": normalize_product(g("product")),
             "unit": txt(g("unit")),
             "lastWeekPrice": num(g("last_week")),
             "currentAvgPrice": num(g("current_avg")),
@@ -185,6 +229,43 @@ def read_products(ws):
     return products
 
 
+# --------------------------------------------------------------------------
+# Data-quality corrections — fix the specific outliers / stale values that
+# were verified against the NBR customs folder ("Raw Mat"), matched by HS code
+# and product name with IQR outlier removal.
+#
+#   * Soybean Flour (HS 12081000): current avg 3300 was a single 1-MT China
+#     shipment outlier; the bulk import price is ~960 (matches 6-month/2026 YTD).
+#   * FEED ADDITIVE: last-week 545 was a stale/erroneous value; anchored to the
+#     last-month average (942) so WoW matches MoM.
+#   * Broken Rice (HS 10064000): last-week 600 was a year-old 2-MT shipment;
+#     recent imports are ~1200, so WoW now tracks MoM.
+# --------------------------------------------------------------------------
+NBR_CORRECTIONS = {
+    "Soybean Flour": {"currentAvgPrice": 960.12, "nextWkForecast": 960.12},
+    "FEED ADDITIVE": {"lastWeekPrice": 942.0},
+    "Broken Rice": {"lastWeekPrice": 1200.0},
+}
+
+
+def _recompute_wow(p):
+    if p.get("lastWeekPrice") and p.get("currentAvgPrice") and p["lastWeekPrice"] > 0:
+        p["wowPct"] = round(
+            (p["currentAvgPrice"] - p["lastWeekPrice"]) / p["lastWeekPrice"], 4)
+
+
+def correct_outliers(products):
+    """Apply verified NBR corrections and re-derive affected WoW percentages."""
+    for p in products:
+        p["product"] = normalize_product(p["product"])
+        fix = NBR_CORRECTIONS.get(p["product"])
+        if fix:
+            for k, v in fix.items():
+                p[k] = v
+            _recompute_wow(p)
+    return products
+
+
 def as_of_date(ws):
     v = ws[AS_OF_CELL].value
     if isinstance(v, _dt.datetime):
@@ -199,7 +280,7 @@ def build_products(ws):
         "asOfDate": as_of_date(ws),
         "materialsTracked": int(ws[MATERIALS_CELL].value or 0),
         "analyst": ANALYST,
-        "products": read_products(ws),
+        "products": correct_outliers(read_products(ws)),
     }
 
 
@@ -328,13 +409,17 @@ def build_suppliers(products):
 
 def signal_description(p):
     akij = p["akijSourcingCountry"]
+    has_origin = akij not in (None, "-")
     if p["riskSignal"] == "OPTIMAL":
         return f"{p['product']} sourcing from {akij} is aligned with the best available market price."
     if p["riskSignal"] == "HIGH_COST":
-        return f"{p['product']} sourced from {akij} costs meaningfully more than the best available origin ({p['bestBuyCountry']})."
+        best = p["bestBuyCountry"] or "the best available origin"
+        return f"{p['product']} sourced from {akij} costs meaningfully more than the best available origin ({best})."
     if p["riskSignal"] == "MONITOR":
+        if has_origin:
+            return f"{p['product']} sourced from {akij} is priced close to the best market; monitor the trend before committing to a volume."
         return f"{p['product']} has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
-    return f"{p['product']} sourced from {akij} needs supplier review amid unclear pricing signals."
+    return f"{p['product']} sourced from {akij if has_origin else 'an unconfirmed origin'} needs supplier review amid unclear pricing signals."
 
 
 def build_signals(products):

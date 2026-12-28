@@ -35,12 +35,14 @@ async function bootstrap() {
   }
 
   document.getElementById("lastUpdated").textContent = `Last updated ${formatDate(AppState.raw.products.asOfDate)}`;
+  const kpiSub = document.getElementById("kpiPortfolioSub");
+  if (kpiSub) kpiSub.textContent = `Portfolio of ${AppState.raw.products.products.length} tracked raw materials · NBR & internal procurement data`;
   document.getElementById("footerDate").textContent = formatDate(AppState.raw.products.asOfDate);
   document.getElementById("settingsAsOf").textContent = formatDate(AppState.raw.products.asOfDate);
   document.getElementById("settingsAnalyst").textContent = AppState.raw.products.analyst;
 
-  applyFilters();
   initFilters(() => renderCurrentView());
+  applyFilters();
   initTheme();
   initSidebar();
   initNav((view) => {

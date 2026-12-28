@@ -79,7 +79,7 @@
       "label": "MONITOR",
       "color": "warning",
       "icon": "alert-circle",
-      "description": "SOYMEAL CIF has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
+      "description": "SOYMEAL CIF sourced from Brazil is priced close to the best market; monitor the trend before committing to a volume."
     },
     {
       "productId": "MAT-010",
@@ -205,7 +205,7 @@
       "label": "MONITOR",
       "color": "warning",
       "icon": "alert-circle",
-      "description": "SOYBEAN FOB has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
+      "description": "SOYBEAN FOB sourced from Brazil is priced close to the best market; monitor the trend before committing to a volume."
     },
     {
       "productId": "MAT-024",
@@ -241,7 +241,7 @@
       "label": "MONITOR",
       "color": "warning",
       "icon": "alert-circle",
-      "description": "SOYBEAN OIL FOB Crude has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
+      "description": "SOYBEAN OIL FOB Crude sourced from Brazil is priced close to the best market; monitor the trend before committing to a volume."
     },
     {
       "productId": "MAT-028",
@@ -475,7 +475,7 @@
       "label": "MONITOR",
       "color": "warning",
       "icon": "alert-circle",
-      "description": "WHEAT FOB 11.5% has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
+      "description": "WHEAT FOB 11.5% sourced from Ukraine is priced close to the best market; monitor the trend before committing to a volume."
     },
     {
       "productId": "MAT-054",
@@ -587,12 +587,12 @@
     },
     {
       "productId": "MAT-066",
-      "product": "BERLEY",
+      "product": "Barley",
       "signal": "MONITOR",
       "label": "MONITOR",
       "color": "warning",
       "icon": "alert-circle",
-      "description": "BERLEY has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
+      "description": "Barley has no confirmed Akij sourcing country on file yet; price trend should be monitored before committing to an origin."
     },
     {
       "productId": "MAT-067",
@@ -601,7 +601,7 @@
       "label": "RISK",
       "color": "danger",
       "icon": "alert-triangle",
-      "description": "COTTON SEED OIL sourced from United States of America needs supplier review amid unclear pricing signals."
+      "description": "COTTON SEED OIL sourced from United States needs supplier review amid unclear pricing signals."
     },
     {
       "productId": "MAT-068",

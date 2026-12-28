@@ -9,8 +9,10 @@ export const fmtUSD = (v, decimals = 0) => {
 
 export const fmtPct = (v, decimals = 1) => {
   if (v === null || v === undefined || Number.isNaN(v)) return "—";
-  const sign = v > 0 ? "+" : "";
-  return `${sign}${(v * 100).toFixed(decimals)}%`;
+  const pct = v * 100;
+  const rounded = Math.abs(pct) < 0.5 / Math.pow(10, decimals) ? 0 : pct;
+  const sign = rounded > 0 ? "+" : "";
+  return `${sign}${rounded.toFixed(decimals)}%`;
 };
 
 export const fmtNum = (v, decimals = 0) => {

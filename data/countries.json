@@ -1,6 +1,48 @@
 {
   "countries": [
     {
+      "country": "United States",
+      "productsSourced": 33,
+      "rank1Count": 21,
+      "totalAppearances": 39,
+      "avgQuotedPrice": 552.2,
+      "products": [
+        "CORN BASIS",
+        "CORN CIF",
+        "CORN FAS",
+        "CORN FOB",
+        "CORN GLUTEN MEAL",
+        "CORN GLUTEN OIL",
+        "COTTON SEED OIL",
+        "Corn DDG CIF",
+        "Corn DDG FOB",
+        "DDGS",
+        "DISTILLER CORN OIL",
+        "MAIZE/CORN",
+        "Maize Flour",
+        "OTHER PROTEIN / MEAL",
+        "SOYBEAN BASIS",
+        "SOYBEAN FOB",
+        "SOYBEAN OIL FOB Crude",
+        "SOYBEAN OIL FOB Refined",
+        "SOYBEAN ORGANIC FEED",
+        "SOYMEAL",
+        "SOYMEAL BASIS",
+        "SOYMEAL FOB",
+        "SOYMEAL FOB Hi-Pro",
+        "SUNSEED OIL",
+        "Soybean CFR",
+        "Soybean CIF",
+        "Soybean Feed",
+        "WHEAT",
+        "WHEAT 10%",
+        "WHEAT FOB 10%",
+        "WHEAT FOB 10.5%",
+        "WHEAT FOB 11%",
+        "WHEAT FOB Midds"
+      ]
+    },
+    {
       "country": "China",
       "productsSourced": 26,
       "rank1Count": 16,
@@ -33,41 +75,6 @@
         "Tricalcium Phosphate",
         "Vegetable Feed Material",
         "Zinc Sulphate"
-      ]
-    },
-    {
-      "country": "United States",
-      "productsSourced": 26,
-      "rank1Count": 16,
-      "totalAppearances": 26,
-      "avgQuotedPrice": 655.9,
-      "products": [
-        "CORN CIF",
-        "CORN FAS",
-        "CORN FOB",
-        "CORN GLUTEN MEAL",
-        "CORN GLUTEN OIL",
-        "COTTON SEED OIL",
-        "Corn DDG CIF",
-        "Corn DDG FOB",
-        "DDGS",
-        "DISTILLER CORN OIL",
-        "MAIZE/CORN",
-        "OTHER PROTEIN / MEAL",
-        "SOYBEAN FOB",
-        "SOYBEAN OIL FOB Crude",
-        "SOYBEAN OIL FOB Refined",
-        "SOYBEAN ORGANIC FEED",
-        "SOYMEAL FOB",
-        "SOYMEAL FOB Hi-Pro",
-        "SUNSEED OIL",
-        "Soybean CFR",
-        "Soybean CIF",
-        "WHEAT 10%",
-        "WHEAT FOB 10%",
-        "WHEAT FOB 10.5%",
-        "WHEAT FOB 11%",
-        "WHEAT FOB Midds"
       ]
     },
     {
@@ -113,7 +120,7 @@
       "totalAppearances": 16,
       "avgQuotedPrice": 587.6,
       "products": [
-        "BERLEY",
+        "Barley",
         "CORN FAS",
         "CORN FOB",
         "Fish Oil",
@@ -182,7 +189,7 @@
       "totalAppearances": 7,
       "avgQuotedPrice": 316.1,
       "products": [
-        "BERLEY",
+        "Barley",
         "CORN CPT",
         "Oats",
         "RAPESEED / CANOLA CPT",
@@ -213,7 +220,7 @@
       "totalAppearances": 6,
       "avgQuotedPrice": 228.2,
       "products": [
-        "BERLEY",
+        "Barley",
         "Sodium Bicarbonate",
         "WHEAT CBOT 11.5%",
         "WHEAT CBOT 12.5%",
@@ -286,28 +293,6 @@
       ]
     },
     {
-      "country": "United States of America",
-      "productsSourced": 2,
-      "rank1Count": 2,
-      "totalAppearances": 4,
-      "avgQuotedPrice": 354.9,
-      "products": [
-        "SOYMEAL BASIS",
-        "Soybean Feed"
-      ]
-    },
-    {
-      "country": "Azov",
-      "productsSourced": 2,
-      "rank1Count": 2,
-      "totalAppearances": 2,
-      "avgQuotedPrice": 192.5,
-      "products": [
-        "WHEAT CBOT 10.5%",
-        "WHEAT FOB 10.5%"
-      ]
-    },
-    {
       "country": "Vietnam",
       "productsSourced": 7,
       "rank1Count": 1,
@@ -374,49 +359,6 @@
       ]
     },
     {
-      "country": "USA",
-      "productsSourced": 3,
-      "rank1Count": 1,
-      "totalAppearances": 3,
-      "avgQuotedPrice": 413.7,
-      "products": [
-        "Maize Flour",
-        "SOYMEAL",
-        "WHEAT"
-      ]
-    },
-    {
-      "country": "United States (USA)",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 3,
-      "avgQuotedPrice": 180.7,
-      "products": [
-        "CORN BASIS"
-      ]
-    },
-    {
-      "country": "United States-Pacific Northwest (Washington)",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 3,
-      "avgQuotedPrice": 426.7,
-      "products": [
-        "SOYBEAN BASIS"
-      ]
-    },
-    {
-      "country": "Black Sea",
-      "productsSourced": 2,
-      "rank1Count": 1,
-      "totalAppearances": 2,
-      "avgQuotedPrice": 400.9,
-      "products": [
-        "RAPESEED / CANOLA FOB",
-        "WHEAT FEED"
-      ]
-    },
-    {
       "country": "Japan",
       "productsSourced": 2,
       "rank1Count": 1,
@@ -436,6 +378,17 @@
       "products": [
         "Palm Kernel Meal",
         "WHEAT AND WHEAT BRAN CBOT 13.5%"
+      ]
+    },
+    {
+      "country": "Spain",
+      "productsSourced": 2,
+      "rank1Count": 1,
+      "totalAppearances": 2,
+      "avgQuotedPrice": 520.1,
+      "products": [
+        "Corn Grits",
+        "WHEAT CIF Feed"
       ]
     },
     {
@@ -467,26 +420,6 @@
       "avgQuotedPrice": 305.7,
       "products": [
         "Cottonseed Meal"
-      ]
-    },
-    {
-      "country": "Canola",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 1725.3,
-      "products": [
-        "RAPESEED OIL FOB Refined"
-      ]
-    },
-    {
-      "country": "Corn",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 137.8,
-      "products": [
-        "CORN GLUTEN FEED"
       ]
     },
     {
@@ -530,16 +463,6 @@
       ]
     },
     {
-      "country": "NW Europe",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 234.5,
-      "products": [
-        "RAPESEED Meal (RSM)"
-      ]
-    },
-    {
       "country": "Oman",
       "productsSourced": 1,
       "rank1Count": 1,
@@ -550,16 +473,6 @@
       ]
     },
     {
-      "country": "Spain",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 275.0,
-      "products": [
-        "WHEAT CIF Feed"
-      ]
-    },
-    {
       "country": "Sunmeal,",
       "productsSourced": 1,
       "rank1Count": 1,
@@ -567,16 +480,6 @@
       "avgQuotedPrice": 128.0,
       "products": [
         "SUNFLOWER MEAL"
-      ]
-    },
-    {
-      "country": "Wheat",
-      "productsSourced": 1,
-      "rank1Count": 1,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 165.0,
-      "products": [
-        "WHEAT BRAN"
       ]
     },
     {
@@ -594,17 +497,6 @@
         "PH RAW MATERIALS",
         "Palm Kernel Meal",
         "Soya Lecithin"
-      ]
-    },
-    {
-      "country": "Baltic",
-      "productsSourced": 2,
-      "rank1Count": 0,
-      "totalAppearances": 2,
-      "avgQuotedPrice": 269.8,
-      "products": [
-        "WHEAT CBOT 12.5%",
-        "WHEAT FOB 12.5%"
       ]
     },
     {
@@ -740,16 +632,6 @@
       "avgQuotedPrice": 1425.0,
       "products": [
         "FISH MEAL"
-      ]
-    },
-    {
-      "country": "Spain (excluding XB, XC)",
-      "productsSourced": 1,
-      "rank1Count": 0,
-      "totalAppearances": 1,
-      "avgQuotedPrice": 765.2,
-      "products": [
-        "Corn Grits"
       ]
     },
     {

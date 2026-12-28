@@ -87,6 +87,8 @@ export function renderKPIs() {
   const avgWow = wowVals.reduce((a, b) => a + b, 0) / (wowVals.length || 1);
   const momVals = list.map((p) => p.momPct).filter((v) => v != null);
   const avgMom = momVals.reduce((a, b) => a + b, 0) / (momVals.length || 1);
+  const momUp = momVals.filter((v) => v > 0.002).length;
+  const momDown = momVals.filter((v) => v < -0.002).length;
   const volatility = Math.sqrt(wowVals.reduce((s, v) => s + (v - avgWow) ** 2, 0) / (wowVals.length || 1));
 
   const singleOrigin = list.filter((p) => !(p.cheapestCountry2 && p.cheapestCountry2 !== "-")).length;
@@ -141,7 +143,7 @@ export function renderKPIs() {
       delta: dir(avgMom) === "up" ? "Rising vs. last month" : dir(avgMom) === "down" ? "Falling vs. last month" : "Flat vs. last month",
       deltaDir: dir(avgMom),
       tooltip: "Average month-on-month price change across filtered materials.",
-      compare: `vs. prior period: <strong>${fmtPct(avgWow)}</strong> WoW`,
+      compare: `${momUp} up · ${momDown} down vs. last month`,
       explain: "Positive means the portfolio got more expensive over the last month.",
     }),
     card({

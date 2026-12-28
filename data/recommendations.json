@@ -652,7 +652,7 @@
     },
     {
       "productId": "MAT-066",
-      "product": "BERLEY",
+      "product": "Barley",
       "action": "Monitor",
       "priority": "medium",
       "color": "warning",
@@ -837,7 +837,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "HIGH_COST",
-      "wowPct": 3.2036,
+      "wowPct": 1.432,
       "forecastDeltaPct": -0.4037
     },
     {
@@ -897,7 +897,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 1.1566,
+      "wowPct": 0.0783,
       "forecastDeltaPct": 0.0
     },
     {
@@ -937,7 +937,7 @@
       "priority": "high",
       "color": "danger",
       "riskSignal": "REVIEW",
-      "wowPct": 2.7926,
+      "wowPct": 0.1034,
       "forecastDeltaPct": 0.0
     },
     {
